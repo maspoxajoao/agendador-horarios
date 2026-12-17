@@ -134,4 +134,4 @@ Os testes do serviço (`AgendamentoServiceTest`) cobrem criação, conflito de h
 
 ## Autor
 
-**João Victor** · [LinkedIn](https://www.linkedin.com/in/jvbraga-dev/)
+**João Victor** · [LinkedIn](https://www.linkedin.com/in/joaovictorbragasoares/)
